@@ -743,6 +743,8 @@ const I18N = { en: { strings: {
   "home.quick.h":"Quick Links","home.quick.zoning":"Look Up Your Zoning","home.quick.pothole":"Report a Pothole",
   "home.quick.ticket":"Pay a Parking Ticket","home.quick.trash":"Trash &amp; Recycling","home.quick.permit":"Permit Portal",
   "home.cityhall.h":"Contact City Hall",
+  "home.lab.title":"Portland Housing Lab",
+  "home.lab.desc":"A separate project of mine: a rent and displacement simulator and a land value tax analysis of Portland's tax roll. Opens a new site.",
   "ask.title":"What do you need?",
   "ask.lede":"Describe your problem in plain words. We'll explain it, name the city department that handles it, and give you the exact next step.",
   "ask.ph":"e.g. there's a pothole on my street",
@@ -1025,6 +1027,7 @@ function renderTabs(){
     (section!=="home"?` &raquo; ${label(section)}`:"");
 }
 
+const HOUSING_LAB_URL = "https://ohutchb-1776.github.io/Housingsim/";
 const HOME_IDS = ["property","status","ask","tools","report","permits","meetings","reps"];
 
 function homeView(){
@@ -1036,6 +1039,7 @@ function homeView(){
     <p>${t("home.p2")}</p>
     <table class="indexlist"><tbody>${HOME_IDS.map(id=>
       `<tr><td class="icon">&raquo;</td><td><a class="title" href="#${id}" onclick="event.preventDefault();go('${id}')">${label(id)}</a><div class="desc">${t("home.desc."+id)}</div></td></tr>`).join("")}
+      <tr><td class="icon">&raquo;</td><td><a class="title" href="${HOUSING_LAB_URL}" target="_blank" rel="noopener">${t("home.lab.title")}</a><div class="desc">${t("home.lab.desc")}</div></td></tr>
     </tbody></table></div>
     <div class="side">
       <div class="sidebox"><h3>${t("home.creator.h")}</h3>
@@ -1043,6 +1047,7 @@ function homeView(){
         <ul>
           <li><a href="mailto:ohutchb@gmail.com">ohutchb@gmail.com</a></li>
           <li><a href="https://www.linkedin.com/in/omari-brent-836542364" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="${HOUSING_LAB_URL}" target="_blank" rel="noopener">${t("home.lab.title")}</a></li>
         </ul>
         <p class="small" style="margin:6px 0 0">${t("home.creator.contact")}</p>
       </div>

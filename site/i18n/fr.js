@@ -37,6 +37,8 @@ I18N.fr = {
     "home.quick.h":"Liens Rapides","home.quick.zoning":"Consulter votre Zonage","home.quick.pothole":"Signaler un Nid-de-Poule",
     "home.quick.ticket":"Payer une Contravention","home.quick.trash":"Ordures et Recyclage","home.quick.permit":"Portail des Permis",
     "home.cityhall.h":"Contacter l'Hôtel de Ville",
+    "home.lab.title":"Portland Housing Lab",
+    "home.lab.desc":"Un autre de mes projets : un simulateur de loyers et de déplacements, et une analyse d'un impôt sur la valeur foncière à partir du rôle fiscal de Portland. S'ouvre sur un autre site.",
     "ask.title":"De quoi avez-vous besoin ?",
     "ask.lede":"Décrivez votre problème avec des mots simples. Nous l'expliquerons, nommerons le service municipal qui s'en occupe et vous donnerons la prochaine étape exacte.",
     "ask.ph":"ex. : il y a un nid-de-poule dans ma rue",
