@@ -37,6 +37,8 @@ I18N.pt = {
     "home.quick.h":"Links Rápidos","home.quick.zoning":"Consultar seu Zoneamento","home.quick.pothole":"Reportar um Buraco",
     "home.quick.ticket":"Pagar Multa de Estacionamento","home.quick.trash":"Lixo e Reciclagem","home.quick.permit":"Portal de Licenças",
     "home.cityhall.h":"Contato da Prefeitura",
+    "home.lab.title":"Portland Housing Lab",
+    "home.lab.desc":"Outro projeto meu: um simulador de aluguéis e deslocamento e uma análise de imposto sobre o valor da terra com o cadastro fiscal de Portland. Abre outro site.",
     "ask.title":"Do que você precisa?",
     "ask.lede":"Descreva seu problema com palavras simples. Vamos explicá-lo, dizer qual departamento municipal cuida dele e dar o próximo passo exato.",
     "ask.ph":"ex.: tem um buraco na minha rua",

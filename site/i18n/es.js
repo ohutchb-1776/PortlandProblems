@@ -39,6 +39,8 @@ I18N.es = {
     "home.quick.h":"Enlaces Rápidos","home.quick.zoning":"Consultar su Zonificación","home.quick.pothole":"Reportar un Bache",
     "home.quick.ticket":"Pagar una Multa de Estacionamiento","home.quick.trash":"Basura y Reciclaje","home.quick.permit":"Portal de Permisos",
     "home.cityhall.h":"Contactar al Ayuntamiento",
+    "home.lab.title":"Portland Housing Lab",
+    "home.lab.desc":"Un proyecto aparte mío: un simulador de alquileres y desplazamiento y un análisis del impuesto sobre el valor del suelo con el registro fiscal de Portland. Abre otro sitio.",
     "ask.title":"¿Qué necesita?",
     "ask.lede":"Describa su problema con palabras sencillas. Se lo explicaremos, le diremos qué departamento municipal lo atiende y le daremos el siguiente paso exacto.",
     "ask.ph":"p. ej., hay un bache en mi calle",
